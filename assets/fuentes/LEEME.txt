@@ -1,0 +1,56 @@
+CONTENIDO EDITABLE DEL JUEGO SARAGURO KALLPAY
+=============================================
+
+En esta carpeta están los textos que aparecen en el juego. Se pueden abrir y
+cambiar con el Bloc de notas o con Visual Studio Code, sin tocar GDevelop.
+
+1) banco_cultural.json  ->  cuadros informativos + preguntas de la trivia
+2) palabras_kichwa.json ->  palabras que dice la jugadora al chocar o recoger algo
+
+
+1) banco_cultural.json
+----------------------
+Cada tema está entre llaves { } y tiene estos campos:
+
+  {
+    "Tema": "minga",
+    "Frase": "La minga es trabajar todos juntos por el bien de la comunidad.",
+    "Pregunta": "¿Qué es una minga?",
+    "Opcion1": "Trabajo comunitario entre todos",
+    "Opcion2": "Una comida",
+    "Opcion3": "Un instrumento",
+    "Correcta": 1
+  }
+
+- "Frase" es el cuadro informativo que sale durante la carrera.
+- "Pregunta" y las tres opciones forman la pregunta de la trivia de esa frase.
+- "Correcta" es el número de la opción correcta: 1, 2 o 3 (sin comillas).
+
+Para AGREGAR un tema nuevo:
+  a. Copia un bloque completo, desde { hasta }.
+  b. Pégalo antes del último ] del archivo.
+  c. Pon una coma , entre el bloque anterior y el nuevo:  }, {
+  d. Cambia los textos y guarda el archivo.
+
+En cada partida salen 3 cuadros. Cada partida nueva empieza en otro tema, así
+que con más temas los jugadores aprenden más cosas distintas.
+
+
+2) palabras_kichwa.json
+-----------------------
+Cada línea es "objeto": "palabra (significado)". Solo cambia el texto de la
+derecha. No cambies los nombres de la izquierda (Piedra, Charco, Borrego...).
+Si cambias una palabra, graba también su voz en assets/audio/voces con el
+mismo nombre de archivo.
+
+
+REGLAS PARA QUE EL JUEGO NO SE ROMPA
+------------------------------------
+- Todos los textos van entre comillas dobles "así".
+- Entre un elemento y otro va una coma; después del último NO va coma.
+- No borres los corchetes [ ] ni las llaves { }.
+- Antes de jugar, revisa el archivo en https://jsonlint.com (pegas el texto y
+  presionas "Validate JSON").
+- Si el archivo tiene un error, el juego no se rompe: usa el contenido que
+  traía guardado dentro del proyecto.
+- Después de guardar, cierra y vuelve a abrir la Vista previa (F5).

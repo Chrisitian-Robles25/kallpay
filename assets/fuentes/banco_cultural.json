@@ -1,0 +1,146 @@
+[
+  {
+    "Tema": "altitud",
+    "Frase": "Saraguro está a unos 2.500 m de altura; por eso suele hacer frío.",
+    "Pregunta": "¿A qué altura aproximada está Saraguro?",
+    "Opcion1": "500 metros",
+    "Opcion2": "2.500 metros",
+    "Opcion3": "5.000 metros",
+    "Correcta": 2
+  },
+  {
+    "Tema": "minga",
+    "Frase": "La minga es trabajar todos juntos por el bien de la comunidad.",
+    "Pregunta": "¿Qué es una minga?",
+    "Opcion1": "Trabajo comunitario entre todos",
+    "Opcion2": "Una comida",
+    "Opcion3": "Un instrumento",
+    "Correcta": 1
+  },
+  {
+    "Tema": "idiomas",
+    "Frase": "En Saraguro se habla kichwa y español.",
+    "Pregunta": "¿Qué idiomas se hablan en Saraguro?",
+    "Opcion1": "Solo español",
+    "Opcion2": "Kichwa y francés",
+    "Opcion3": "Kichwa y español",
+    "Correcta": 3
+  },
+  {
+    "Tema": "tupu",
+    "Frase": "El tupu es un prendedor tradicional que sujeta la vestimenta.",
+    "Pregunta": "¿Para qué sirve el tupu?",
+    "Opcion1": "Para sujetar la vestimenta",
+    "Opcion2": "Para sembrar maíz",
+    "Opcion3": "Para tocar música",
+    "Correcta": 1
+  },
+  {
+    "Tema": "sara",
+    "Frase": "En kichwa, «sara» significa maíz.",
+    "Pregunta": "¿Qué significa «sara» en kichwa?",
+    "Opcion1": "Agua",
+    "Opcion2": "Maíz",
+    "Opcion3": "Montaña",
+    "Correcta": 2
+  },
+  {
+    "Tema": "Wiki",
+    "Frase": "El Wiki es un personaje bromista de las fiestas de Navidad.",
+    "Pregunta": "¿Quién es el Wiki?",
+    "Opcion1": "Un instrumento",
+    "Opcion2": "Un cultivo",
+    "Opcion3": "Un personaje bromista de Navidad",
+    "Correcta": 3
+  },
+  {
+    "Tema": "lana",
+    "Frase": "La ropa saraguro se teje tradicionalmente con lana de borrego.",
+    "Pregunta": "¿Con qué se teje tradicionalmente la ropa saraguro?",
+    "Opcion1": "Algodón",
+    "Opcion2": "Lana de borrego",
+    "Opcion3": "Paja",
+    "Correcta": 2
+  },
+  {
+    "Tema": "Raymi",
+    "Frase": "En Saraguro se celebran cuatro Raymi durante el año.",
+    "Pregunta": "¿Cuántos Raymi se celebran durante el año?",
+    "Opcion1": "Cuatro",
+    "Opcion2": "Dos",
+    "Opcion3": "Uno",
+    "Correcta": 1
+  },
+  {
+    "Tema": "Inti Raymi",
+    "Frase": "El Inti Raymi celebra al sol y se relaciona con el tiempo de cosecha.",
+    "Pregunta": "¿Con qué se relaciona el Inti Raymi?",
+    "Opcion1": "La lluvia",
+    "Opcion2": "El sol y la cosecha",
+    "Opcion3": "La luna nueva",
+    "Correcta": 2
+  },
+  {
+    "Tema": "pambamesa",
+    "Frase": "La pambamesa es una comida compartida por la comunidad.",
+    "Pregunta": "¿Qué es la pambamesa?",
+    "Opcion1": "Un sombrero",
+    "Opcion2": "Una danza",
+    "Opcion3": "Una comida compartida",
+    "Correcta": 3
+  },
+  {
+    "Tema": "yupaychani",
+    "Frase": "«Yupaychani» significa «gracias» en kichwa.",
+    "Pregunta": "¿Qué significa «yupaychani»?",
+    "Opcion1": "Gracias",
+    "Opcion2": "Buenos días",
+    "Opcion3": "Hasta luego",
+    "Correcta": 1
+  },
+  {
+    "Tema": "achachay",
+    "Frase": "«Achachay» expresa que se siente frío.",
+    "Pregunta": "¿Cuándo se dice «achachay»?",
+    "Opcion1": "Cuando hay hambre",
+    "Opcion2": "Cuando se siente frío",
+    "Opcion3": "Cuando se tiene sueño",
+    "Correcta": 2
+  },
+  {
+    "Tema": "chaki",
+    "Frase": "«Chaki» puede significar «seco» o «sediento» en kichwa.",
+    "Pregunta": "¿Qué significa «chaki»?",
+    "Opcion1": "Caliente",
+    "Opcion2": "Rápido",
+    "Opcion3": "Seco o sediento",
+    "Correcta": 3
+  },
+  {
+    "Tema": "sombrero",
+    "Frase": "El sombrero tradicional saraguro forma parte de la vestimenta y protege del sol.",
+    "Pregunta": "¿Qué prenda protege la cabeza del sol?",
+    "Opcion1": "El sombrero",
+    "Opcion2": "El tupu",
+    "Opcion3": "La pollera",
+    "Correcta": 1
+  },
+  {
+    "Tema": "kallpay",
+    "Frase": "«Kallpay» significa correr; «¡kallpay!» anima a correr.",
+    "Pregunta": "¿Qué significa «kallpay»?",
+    "Opcion1": "Compartir",
+    "Opcion2": "Correr",
+    "Opcion3": "Agradecer",
+    "Correcta": 2
+  },
+  {
+    "Tema": "paway",
+    "Frase": "«Paway» significa «¡salta!» en kichwa.",
+    "Pregunta": "¿Qué significa «paway»?",
+    "Opcion1": "¡Come!",
+    "Opcion2": "¡Duerme!",
+    "Opcion3": "¡Salta!",
+    "Correcta": 3
+  }
+]
